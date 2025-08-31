@@ -1,0 +1,15 @@
+/*
+Demonstrate compound assignment operators: +=, -=, *=, /=, %=
+*/
+
+public class ArithmeticCompoundAssignment {
+    public static void main(String[] args) {
+        int a = 5;
+        a += 3;
+        a -= 2;
+        a *= 4;
+        a /= 2;
+        a %= 3;
+        System.out.println("Final value of a: " + a);
+    }
+}
